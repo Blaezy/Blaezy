@@ -1,202 +1,253 @@
-\<!-- ==================== HEADER ==================== -->
+ <!-- ==================== HEADER ==================== -->
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Blaezy](https://github.com/Blaezy)">   \<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090b,50:172554,100:312e81&text=ANKIT%20SINGH&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=Frontend%20Developer%20%7C%20Full-Stack%20Explorer&descAlignY=65&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:09090b,50:172554,100:312e81\&text=ANKIT%20SINGH\&fontColor=ffffff\&fontSize=55\&fontAlignY=45\&desc=Frontend%20Developer%20%7C%20Full-Stack%20Explorer\&descAlignY=65\&descSize=16\&animation=fadeIn)" width="100%" /> \</a>
+<a href="https://github.com/Blaezy">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,50:111C3A,100:263B70&text=ANKIT%20KUMAR%20SINGH&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20Crafting%20Web%20Applications&descSize=15&descAlignY=62&animation=fadeIn" width="100%" />
+</a>
 
-\<br/>
+<br/>
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+for+the+web.;Turning+ideas+into+working+products.;Learning%2C+building%2C+and+improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=600\&lines=Building+for+the+web.;Turning+ideas+into+working+products.;Learning%2C+building%2C+and+improving)." alt="Typing SVG" />
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+modern+web+applications.;Turning+ideas+into+real+products.;Frontend+to+Backend%2C+one+project+at+a+time." alt="Typing SVG" />
 
-\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Blaezy](https://github.com/Blaezy)">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Blaezy&style=flat-square&color=1d4ed8&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Blaezy\&style=flat-square\&color=1d4ed8\&label=PROFILE+VIEWS)" alt="Profile views" />
-\</a>
-\&nbsp;
-\<a href="[https://portfolio-blaezy.vercel.app/](https://portfolio-blaezy.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square\&logo=vercel\&logoColor=white)" />
-\</a>
-\&nbsp;
-\<a href="[https://github.com/Blaezy?tab=repositories](https://github.com/Blaezy?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/Repositories-Explore-111827?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/Repositories-Explore-111827?style=flat-square\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/Blaezy">
+  <img src="https://img.shields.io/badge/GitHub-Blaezy-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://portfolio-blaezy.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/Blaezy?tab=repositories">
+  <img src="https://img.shields.io/badge/Projects-Explore-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</div>
+<br/><br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=Blaezy&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
 
-## About Me
-
-I'm Ankit, a developer focused on building modern web experiences and exploring full-stack development.
-
-I enjoy working with frontend technologies, experimenting with new tools, and understanding how applications work beyond the user interface.
-
-Currently, I'm focused on:
-
-- Building responsive and interactive web applications.
-- Improving my React and TypeScript skills.
-- Exploring backend development with Node.js and Express.
-- Working with databases, authentication, and REST APIs.
-- Writing cleaner and more maintainable code.
-
-\<br/>
-
-## Tech Stack
-
-**Frontend Development**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,redux&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,redux\&theme=dark)" /> \</p>
-
-**Backend Development**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mongoose&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mongoose\&theme=dark)" />
-\</p>
-
-**Tools & Platforms**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,npm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,npm\&theme=dark)" />
-\</p>
+</div>
 
 ---
 
-## Featured Work
+## ABOUT ME
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<div align="center">
 
-### PlayStack
+I'm **Ankit Kumar Singh**, a Full-Stack Developer interested in building complete web applications — from clean, interactive user interfaces to backend functionality.
 
-A game discovery and tracking project designed to organize gaming collections.
+I enjoy turning ideas into practical projects, solving problems, and understanding how different parts of an application work together.
 
-**Focus areas**
+I work with **React, JavaScript, TypeScript, Node.js, Express, and MongoDB**, while continuously improving my development skills through hands-on projects.
 
-- Game discovery
-- Personal game library
-- Playing status management
+</div>
 
-**Tech:** React, Redux Toolkit, RAWG API
+<br/>
 
-\</td> \<td width="50%" valign="top">
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-### Sky-Mart
+**WHAT I WORK WITH**
 
-An e-commerce project focused on building a modern shopping experience.
+- Responsive frontend development
+- React-based applications
+- REST API development
+- Backend authentication
+- Database integration
 
-**Focus areas**
+</td>
+<td width="50%" valign="top">
 
-- Product discovery
+**WHAT I FOCUS ON**
+
+- Building practical projects
+- Writing maintainable code
+- Understanding application architecture
+- Improving problem-solving skills
+- Learning through experimentation
+
+</td>
+</tr>
+</table>
+
+---
+
+## TECHNOLOGIES & TOOLS
+
+<h3 align="center">Frontend Development</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,redux&theme=dark" />
+</div>
+
+<h3 align="center">Backend & Database</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
+</div>
+
+<h3 align="center">Development Tools</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,npm&theme=dark" />
+</div>
+
+---
+
+## SELECTED PROJECTS
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">PLAYSTACK</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/GAME-DISCOVERY-1D4ED8?style=flat-square"/>
+</div>
+
+A game discovery and tracking application for organizing your gaming collection.
+
+- Discover games
+- Track gaming progress
+- Organize games by status
+- Integrate with RAWG API
+
+**Built with:** React, Redux Toolkit, RAWG API
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">SKY-MART</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/WEB-ECOMMERCE-1D4ED8?style=flat-square"/>
+</div>
+
+An e-commerce project focused on building a modern and intuitive shopping experience.
+
 - Product listings
-- Shopping interface
+- Product discovery
+- Modern shopping interface
 
-**Tech:** React, JavaScript, Tailwind CSS
+**Built with:** React, JavaScript, Tailwind CSS
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Productivity Dashboard
+<h3 align="center">PRODUCTIVITY DASHBOARD</h3>
 
-A personal productivity application for organizing tasks and managing daily work.
+<div align="center">
+<img src="https://img.shields.io/badge/PRODUCTIVITY-WEB_APP-1D4ED8?style=flat-square"/>
+</div>
 
-**Focus areas**
+A personal dashboard designed to organize tasks and manage daily productivity.
 
-- Task management
+- Task creation and management
 - Search and filtering
+- Light and dark themes
 - Local storage
-- Theme switching
 
-**Tech:** React, JavaScript, Tailwind CSS
+**Built with:** React, JavaScript, Tailwind CSS
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### Social Media Layout
+<h3 align="center">SOCIAL MEDIA LAYOUT</h3>
 
-A frontend practice project focused on recreating a social media interface.
+<div align="center">
+<img src="https://img.shields.io/badge/FRONTEND-UI_DESIGN-1D4ED8?style=flat-square"/>
+</div>
 
-**Focus areas**
+A frontend project focused on social media interface design and layout development.
 
-- UI development
-- Layout design
-- Responsive styling
+- Interface development
+- Layout composition
+- Styling and presentation
 
-**Repository:** [social-media-layout](https://github.com/Blaezy/social-media-layout)
+**Repository:** [View Project](https://github.com/Blaezy/social-media-layout)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Blaezy?tab=repositories](https://github.com/Blaezy?tab=repositories)">   \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/Blaezy?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</div>
-
----
-
-## GitHub Analytics
-
-\<div align="center">
-
-\<a href="[https://github.com/Blaezy](https://github.com/Blaezy)">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Blaezy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Blaezy\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=60A5FA\&text_color=C9D1D9\&rank_icon=github)" />
-\</a>
-\<a href="[https://github.com/Blaezy](https://github.com/Blaezy)">
-&#x20; \<img height="170" src="[https://streak-stats.demolab.com?user=Blaezy&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA](https://streak-stats.demolab.com?user=Blaezy\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=60A5FA\&fire=60A5FA\&currStreakLabel=60A5FA)" />
-\</a>
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/Blaezy](https://github.com/Blaezy)">
-&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Blaezy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Blaezy\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&text_color=C9D1D9)" />
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Blaezy&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Blaezy\&bg_color=0D1117\&color=60A5FA\&line=3B82F6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
-
-\</div>
+</div>
 
 ---
 
-## Currently Exploring
+## GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-| Area            | Focus                                 |
-| :-------------- | :------------------------------------ |
-| Frontend        | Advanced React & TypeScript           |
-| Backend         | Node.js, Express & MongoDB            |
-| Authentication  | Access & Refresh Tokens               |
-| Development     | Clean Code & Application Architecture |
-| Problem Solving | Data Structures & Algorithms          |
+<a href="https://github.com/Blaezy">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Blaezy&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
+</a>
 
-\</div>
+<a href="https://github.com/Blaezy">
+<img height="180" src="https://streak-stats.demolab.com?user=Blaezy&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Blaezy">
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blaezy&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+</a>
+
+</div>
 
 ---
 
-## Connect
+## CONTRIBUTION ACTIVITY
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Blaezy](https://github.com/Blaezy)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Blaezy-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Blaezy-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://portfolio-blaezy.vercel.app/](https://portfolio-blaezy.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Website-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Blaezy&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" />
 
-\<br/>\<br/>
+</div>
 
-\<sub>Building consistently. Learning continuously. Improving with every project.\</sub>
+---
 
-\</div>
+## CURRENT FOCUS
 
-\<!-- ==================== END ==================== -->
+<div align="center">
+
+| Area | Focus |
+|:---|:---|
+| Frontend | React, TypeScript & modern UI development |
+| Backend | Node.js, Express & REST APIs |
+| Database | MongoDB & Mongoose |
+| Authentication | Access & Refresh Tokens |
+| Architecture | Clean Code & Application Design |
+| Problem Solving | Data Structures & Algorithms |
+
+</div>
+
+---
+
+## CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/Blaezy">
+<img src="https://img.shields.io/badge/GitHub-Blaezy-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://portfolio-blaezy.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>Building consistently. Learning continuously. Improving with every project.</sub>
+
+</div>
+
+<!-- ==================== END ==================== -->
