@@ -32,44 +32,13 @@
 
 ## ABOUT ME
 
-<div align="center">
+I'm **Ankit Kumar Singh**, a Full-Stack Developer who enjoys building modern, functional, and user-friendly web applications.
 
-I'm **Ankit Kumar Singh**, a Full-Stack Developer interested in building complete web applications — from clean, interactive user interfaces to backend functionality.
+I like taking ideas from concept to completion, creating intuitive interfaces, developing backend functionality, and connecting everything into a working product.
 
-I enjoy turning ideas into practical projects, solving problems, and understanding how different parts of an application work together.
+My experience includes working with React, JavaScript, TypeScript, Node.js, Express, and MongoDB. I enjoy exploring new technologies, solving development challenges, and improving through hands-on projects.
 
-I work with **React, JavaScript, TypeScript, Node.js, Express, and MongoDB**, while continuously improving my development skills through hands-on projects.
-
-</div>
-
-<br/>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-**WHAT I WORK WITH**
-
-- Responsive frontend development
-- React-based applications
-- REST API development
-- Backend authentication
-- Database integration
-
-</td>
-<td width="50%" valign="top">
-
-**WHAT I FOCUS ON**
-
-- Building practical projects
-- Writing maintainable code
-- Understanding application architecture
-- Improving problem-solving skills
-- Learning through experimentation
-
-</td>
-</tr>
-</table>
+I'm always looking to build better things, understand how they work, and grow as a developer.
 
 ---
 
@@ -179,55 +148,6 @@ A frontend project focused on social media interface design and layout developme
 <a href="https://github.com/Blaezy?tab=repositories">
 <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-</div>
-
----
-
-## GITHUB STATISTICS
-
-<div align="center">
-
-<a href="https://github.com/Blaezy">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Blaezy&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
-</a>
-
-<a href="https://github.com/Blaezy">
-<img height="180" src="https://streak-stats.demolab.com?user=Blaezy&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Blaezy">
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blaezy&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
-</a>
-
-</div>
-
----
-
-## CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Blaezy&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
-
----
-
-## CURRENT FOCUS
-
-<div align="center">
-
-| Area | Focus |
-|:---|:---|
-| Frontend | React, TypeScript & modern UI development |
-| Backend | Node.js, Express & REST APIs |
-| Database | MongoDB & Mongoose |
-| Authentication | Access & Refresh Tokens |
-| Architecture | Clean Code & Application Design |
-| Problem Solving | Data Structures & Algorithms |
 
 </div>
 
