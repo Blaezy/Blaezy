@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/Blaezy">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,50:111C3A,100:263B70&text=ANKIT%20KUMAR%20SINGH&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20Crafting%20Web%20Applications&descSize=15&descAlignY=62&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,50:111C3A,100:263B70&text=ANKIT%20KUMAR%20SINGH&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20Building%20Digital%20Experiences&descSize=15&descAlignY=62&animation=fadeIn" width="100%" />
 </a>
 
 <br/>
